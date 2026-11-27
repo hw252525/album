@@ -1,0 +1,6 @@
+{
+  "name": "Monograph — 한 장씩 넘기는 포토 앨범",
+  "description": "여러 장의 사진을 한 쪽에 한 장씩 편집하고 제목과 설명을 담아 PDF로 저장하는 단일 HTML 포토 앨범 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
